@@ -1,6 +1,19 @@
 {
   "products": [
     {
+      "id": 4,
+      "published": true,
+      "category": "art",
+      "name": "123",
+      "status": "available",
+      "price": "123",
+      "size": "",
+      "time": "",
+      "image": "",
+      "imageAlt": "123",
+      "description": "123"
+    },
+    {
       "id": 3,
       "published": true,
       "category": "table",
