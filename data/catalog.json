@@ -1,6 +1,19 @@
 {
   "products": [
     {
+      "id": 3,
+      "published": true,
+      "category": "decor",
+      "name": "Шахматы",
+      "status": "order",
+      "price": "от 13 500",
+      "size": "",
+      "time": "14–21 день",
+      "image": "/assets/products/1796672449886-1796672450310-img-5207-compressed.jpeg",
+      "imageAlt": "Шахматы",
+      "description": "Шахматы из эпоксидной смолы — это не просто настольная игра, а полноценный предмет интерьера, который привлекает внимание с первого взгляда. Каждая фигура и доска создаются вручную."
+    },
+    {
       "id": 2,
       "published": true,
       "category": "decor",
