@@ -1,19 +1,6 @@
 {
   "products": [
     {
-      "id": 1,
-      "published": true,
-      "category": "clock",
-      "name": "Тихая глубина",
-      "status": "available",
-      "price": "8 900 ₽",
-      "size": "Ø 40 см",
-      "time": "Готово к отправке",
-      "image": "assets/product-clock-emerald.png",
-      "imageAlt": "Часы из изумрудной эпоксидной смолы и тёмного дерева",
-      "description": "Настенные часы в глубоком зелёном оттенке с тёплыми металлическими акцентами."
-    },
-    {
       "id": 2,
       "published": true,
       "category": "clock",
